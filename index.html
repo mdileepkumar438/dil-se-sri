@@ -2,85 +2,109 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#faf5e9">
   <title>Dileep Kumar &amp; Naga Srinithya | Wedding Invitation</title>
   <meta name="description" content="Join our families for the reception on 19 December and wedding muhurtham on 20 December 2026 at P.B.R. Convention, Hyderabad.">
-  <link rel="stylesheet" href="style.css">
-  <script src="welcome.js" defer></script>
-  <script src="countdown.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2bc5714ba003">
+  <script src="motion.js?v=2bc5714ba003" defer></script>
+  <script src="music.js?v=2bc5714ba003" defer></script>
+  <script src="welcome.js?v=2bc5714ba003" defer></script>
+  <script src="countdown.js?v=2bc5714ba003" defer></script>
 </head>
-<body>
-  <dialog class="wedding-welcome" id="welcome-card" aria-labelledby="welcome-names" aria-describedby="welcome-date">
-    <div class="welcome-frame">
-      <div class="welcome-letter">
-        <div class="welcome-crest" aria-hidden="true"><i>D</i><i>S</i></div>
-        <p class="overline">A wedding invitation</p>
-        <h2 id="welcome-names">Dileep Kumar <span>&amp;</span> Naga Srinithya</h2>
-        <p id="welcome-date">19–20 December 2026 · Hyderabad</p>
-        <button type="button" class="open-invitation" autofocus>Open Invitation</button>
+<body data-invitation-side="groom" data-music="">
+  <dialog class="wedding-welcome" id="welcome-card" aria-labelledby="welcome-heading" aria-describedby="open-hint">
+    <div class="courtyard welcome-scene">
+      <div class="envelope-intro">
+        <p class="overline">The wedding invitation</p>
+        <h2 id="welcome-heading">You’re invited</h2>
+        <p class="byline">Dileep Kumar &amp; Naga Srinithya</p>
       </div>
-      <img class="welcome-procession" src="assets/procession.webp" width="1440" height="480" alt="">
+      <div class="envelope">
+        <div class="insert" aria-hidden="true"><i>Our wedding</i><strong>Dileep Kumar &amp; Naga Srinithya</strong><p>19–20 December 2026</p></div>
+        <div class="pocket" aria-hidden="true"></div><div class="flap" aria-hidden="true"></div>
+        <button type="button" class="brass-seal" aria-label="Open wedding invitation" autofocus>DS</button>
+      </div>
+      <div class="seal-caption"><p id="open-hint">Tap the seal to open</p><p class="overline">19–20 December 2026 · Hyderabad</p></div>
     </div>
   </dialog>
   <a class="skip" href="#celebrations">Skip to event details</a>
   <header class="mast">
     <a class="wordmark" href="#invitation">The wedding invitation</a>
-    <nav aria-label="Invitation navigation"><a href="#celebrations">Celebrations</a><a href="#venue">Venue</a></nav>
+    <nav aria-label="Invitation navigation"><a href="#celebrations">Celebrations</a><a href="#story">Our story</a><a href="#venue">Venue</a></nav>
   </header>
   <main>
-    <section id="invitation" aria-labelledby="names" class="cover">
+    <section id="invitation" aria-labelledby="names" class="cover courtyard">
       <div class="invitation-copy">
-        <div class="seal" aria-label="DS monogram">
-          <svg aria-hidden="true" viewBox="0 0 88 98" fill="none"><path d="M5 93V52Q5 39 16 39Q13 26 26 25Q25 15 35 13L44 4L53 13Q63 15 62 25Q75 26 72 39Q83 39 83 52V93ZM10 88H78" stroke="currentColor"/></svg>
-          <span aria-hidden="true">DS</span>
-        </div>
+        <div class="seal" aria-label="DS monogram"><svg aria-hidden="true" viewBox="0 0 88 98" fill="none"><path d="M5 93V52Q5 39 16 39Q13 26 26 25Q25 15 35 13L44 4L53 13Q63 15 62 25Q75 26 72 39Q83 39 83 52V93ZM10 88H78" stroke="currentColor"/></svg><span aria-hidden="true">DS</span></div>
         <p class="overline">Together with our families</p>
         <h1 id="names" tabindex="-1">Dileep Kumar <span class="amp">&amp;</span> Naga Srinithya</h1>
         <p class="welcome">We invite you to celebrate our marriage<br> and bless the beginning of our life together.</p>
-        <p class="dateline">19–20 December 2026 <span>·</span> Hyderabad</p>
-        <nav class="event-links" aria-label="Choose a celebration">
-          <a href="#reception">Reception <small>Saturday evening</small></a>
-          <a href="#wedding">Wedding <small>Sunday morning</small></a>
-        </nav>
-        <section class="countdown" aria-labelledby="countdown-label" hidden>
-          <p class="overline" id="countdown-label">Until the wedding muhurtham</p>
-          <div class="clock" role="timer" aria-labelledby="countdown-label">
-            <span><b></b>Days</span>
-            <span><b></b>Hours</span>
-            <span><b></b>Minutes</span>
-            <span><b></b>Seconds</span>
-          </div>
-        </section>
+        <p class="dateline">19–20 December 2026 · Hyderabad</p>
+        <a class="scroll-cue" href="#save-date"><span aria-hidden="true"></span>Discover the celebrations</a>
       </div>
-      <figure class="temple"><img src="assets/temple.webp" alt="A scalloped temple entrance framed by peacocks and gardens." fetchpriority="high"></figure>
     </section>
-    <section id="celebrations" class="celebrations" aria-labelledby="schedule">
-      <h2 id="schedule">The celebrations</h2>
-      <img class="procession" src="assets/procession.webp" width="1440" height="480" alt="A ceremonial wedding procession with elephants and parasols." loading="lazy">
-      <div class="events">
-        <article id="reception" tabindex="-1">
-          <p class="overline">Saturday · 19 December 2026</p>
-          <h3>Reception</h3>
-          <p class="hour"><time datetime="2026-12-19T18:30:00+05:30">6:30 PM</time> onwards</p>
-          <p>Dinner from <time datetime="2026-12-19T20:00:00+05:30">8:00 PM</time> onwards.</p>
-          <a class="calendar" href="reception.ics" download>Add reception to calendar</a>
-        </article>
-        <article id="wedding" tabindex="-1">
-          <p class="overline">Sunday · 20 December 2026</p>
-          <h3>Wedding muhurtham</h3>
-          <p class="hour"><time datetime="2026-12-20T04:46:00+05:30">4:46 AM</time></p>
-          <p>Ashwani Nakshatram – Vruschika Lagnam</p>
-          <a class="calendar" href="wedding.ics" download>Add wedding to calendar</a>
-        </article>
+    <section class="section" id="save-date" aria-labelledby="countdown-title">
+      <div class="paper reveal">
+        <p class="overline">Save the date</p><h2 id="countdown-title">Counting down<br>to forever</h2>
+        <div class="countdown" hidden><p class="sr-only" id="countdown-label">Until the wedding muhurtham</p>
+          <div class="clock" role="timer" aria-labelledby="countdown-label"><span><b></b>Days</span><span><b></b>Hours</span><span><b></b>Minutes</span><span><b></b>Seconds</span></div>
+        </div>
+        <p class="muhurtham-line">Wedding muhurtham · 20 December 2026<br><strong>4:46 AM IST</strong></p>
       </div>
+    </section>
+    <section class="section celebrations" id="celebrations" aria-labelledby="schedule">
+      <img class="procession reveal" src="assets/procession.webp" width="1440" height="480" alt="A ceremonial wedding procession with elephants and parasols." loading="lazy">
+      <p class="overline">The celebrations</p><h2 id="schedule">Join us on these days</h2>
+      <div class="events"><article class="event paper reveal" id="groom-haldi" tabindex="-1" data-status="pending">
+      <svg class="event-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c-4 6-5 10-5 13a5 5 0 0 0 10 0c0-3-1-7-5-13Z M14 34h36c-2 8-9 13-18 13s-16-5-18-13Z M27 47l-3 9h16l-3-9 M10 34h44"/></svg>
+      <p class="overline">Groom’s celebration</p>
+      <h3>Haldi</h3>
+      <p class="pending">Date and venue to be confirmed</p><p class="coming-soon">Details coming soon</p>
+    </article>
+<article class="event paper reveal" id="pellikoduku" tabindex="-1" data-status="pending">
+      <svg class="event-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c-4 6-5 10-5 13a5 5 0 0 0 10 0c0-3-1-7-5-13Z M14 34h36c-2 8-9 13-18 13s-16-5-18-13Z M27 47l-3 9h16l-3-9 M10 34h44"/></svg>
+      <p class="overline">Groom’s celebration</p>
+      <h3>Pellikoduku</h3>
+      <p class="pending">Date and venue to be confirmed</p><p class="coming-soon">Details coming soon</p>
+    </article>
+<article class="event paper reveal" id="reception" tabindex="-1" data-status="confirmed">
+      <svg class="event-icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="25" cy="38" r="13"/><circle cx="39" cy="38" r="13"/><path d="m34 19 5-7 5 7-5 5Z M34 19h10"/></svg>
+      <p class="overline">Together</p>
+      <h3>Reception</h3>
+      <p class="event-date">Saturday, 19 December 2026</p><p class="hour"><time datetime="2026-12-19T18:30:00+05:30">6:30 PM onwards</time></p>
+      <p>Dinner from 8:00 PM onwards.</p><p class="event-venue">P.B.R. Convention</p><p class="event-address">Nagole to Bandlaguda Road, Nagole, Hyderabad</p>
+      <div class="event-actions"><a class="btn" href="https://maps.app.goo.gl/MJoBTXudx6jjYGaq9">Directions</a>
+      <a class="btn" href="reception.ics" download>Add to calendar</a></div>
+    </article>
+<article class="event paper reveal" id="wedding" tabindex="-1" data-status="confirmed">
+      <svg class="event-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c-4 6-5 10-5 13a5 5 0 0 0 10 0c0-3-1-7-5-13Z M14 34h36c-2 8-9 13-18 13s-16-5-18-13Z M27 47l-3 9h16l-3-9 M10 34h44"/></svg>
+      <p class="overline">Together</p>
+      <h3>Wedding muhurtham</h3>
+      <p class="event-date">Sunday, 20 December 2026</p><p class="hour"><time datetime="2026-12-20T04:46:00+05:30">4:46 AM</time></p>
+      <p>Ashwani Nakshatram – Vruschika Lagnam</p><p class="event-venue">P.B.R. Convention</p><p class="event-address">Nagole to Bandlaguda Road, Nagole, Hyderabad</p>
+      <div class="event-actions"><a class="btn" href="https://maps.app.goo.gl/MJoBTXudx6jjYGaq9">Directions</a>
+      <a class="btn" href="wedding.ics" download>Add to calendar</a></div>
+    </article></div>
       <p class="timezone">All times are local to Hyderabad (IST).</p>
     </section>
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <p class="overline">Our story</p><h2 id="story-title">A lifetime, together</h2>
+      <p class="story-lead reveal">Our story will be shared here soon.</p>
+      <div class="polaroids"><figure class="polaroid reveal"><div class="photo-placeholder"><span aria-hidden="true">♡</span><small>Photographs coming soon</small></div></figure><figure class="polaroid reveal"><div class="photo-placeholder"><span aria-hidden="true">♡</span><small>Photographs coming soon</small></div></figure><figure class="polaroid reveal"><div class="photo-placeholder"><span aria-hidden="true">♡</span><small>Photographs coming soon</small></div></figure></div>
+    </section>
+    <section class="section" id="family" aria-labelledby="family-title">
+      <div class="paper reveal"><p class="overline">With love from</p><h2 id="family-title">Our families</h2>
+        <div class="families"><div><p class="overline">Groom’s family</p><p class="family-names">Sri. Munagapati Srinivas Aswani Kumar<span class="family-and">&amp;</span>Smt. Munagapati Jyothi</p></div><span class="family-heart" aria-hidden="true">♡</span><div><p class="overline">Bride’s family</p><p class="family-names">(Late) Bhrugubanda Venkata Srinivas<span class="family-and">&amp;</span>Smt. Bhrugubanda Chandrika</p></div></div><p class="family-note">Your presence and blessings are the greatest gift.</p>
+      </div>
+    </section>
     <section class="venue" id="venue" aria-labelledby="hall">
-      <div><p class="overline">Venue for both celebrations</p><h2 id="hall">P.B.R. Convention</h2>
+      <div><p class="overline">Venue for the reception and wedding</p><h2 id="hall">P.B.R. Convention</h2>
       <address>Nagole to Bandlaguda Road, Nagole, Hyderabad</address></div>
       <a class="maps" href="https://maps.app.goo.gl/MJoBTXudx6jjYGaq9">Open in Google Maps</a>
     </section>
   </main>
+  <div class="guest-controls"><button class="music-toggle" type="button" hidden>Play music</button></div>
+  <audio id="wedding-music" loop preload="none"></audio>
 </body>
 </html>

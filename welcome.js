@@ -2,18 +2,26 @@
   const card = document.querySelector("#welcome-card");
   if (!card || typeof card.showModal !== "function") return;
 
-  const openButton = card.querySelector("button");
+  const openButton = card.querySelector(".brass-seal");
   let opening = false;
   async function openInvitation() {
     if (opening) return;
     opening = true;
+    window.InvitationMusic?.open();
     try {
-      if (!matchMedia("(prefers-reduced-motion: reduce)").matches && card.animate) {
-        await card.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 320, easing: "ease-out", fill: "forwards" }).finished;
+      if (window.InvitationMotion?.enabled && card.animate) {
+        card.classList.add("unsealing");
+        await card.animate([{ opacity: 1 }, { opacity: 0 }], {
+          delay: 1800, duration: 650, easing: "ease-out", fill: "forwards"
+        }).finished;
       }
+    } catch (error) {
+      // An interrupted transition must never leave the invitation locked.
+      if (error.name !== "AbortError") console.warn("Welcome transition unavailable", error);
     } finally {
       card.close();
       document.documentElement.classList.remove("welcome-open");
+      document.documentElement.classList.add("invitation-live");
       const destination = document.getElementById(location.hash.slice(1)) || document.getElementById("names");
       if (!destination.hasAttribute("tabindex")) destination.tabIndex = -1;
       destination.focus({ preventScroll: true });
